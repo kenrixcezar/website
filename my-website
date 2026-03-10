@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>RNHS Website</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="header">
+    <!-- Logo -->
+    <img src="/FB_IMG_1769408928933.jpg" alt="School Logo" class="logo">
+
+    <!-- Building -->
+    <img src="/Screenshot_20260126-142406.png" alt="RNHS Building" class="building">
+
+    <!-- Text -->
+    <h1></h1>
+  </header>
+
+  <!-- NAVIGATION -->
+  <nav class="nav">
+<a href="index.html">Home</a>
+<a href="mission.html">Mission</a>
+<a href="vision.html">Vision</a>
+<a href="strands.html">Strands</a>
+<a href="about.html">About RNHS</a>
+<a href="facilities.html">Facilities</a>
+<a href="events.html">Events</a>
+<a href="history.html">History</a>
+</nav>
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p>Rosales National High School</p>
+  </footer>
+  <a href="index.html" 
+  
+</body>
+</html>
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* Header area */
+.header {
+  background-color: #7a6900; /* green */
+  text-align: center;
+  padding: 20px;
+}
+
+.logo {
+  width: 100px;
+  margin-bottom: 15px;
+}
+
+.building {
+  width: 800px;
+  max-width: 100%;
+  display: block;
+  margin: 0 auto 15px auto;
+  border: 2px solid #000;
+}
+
+.header h1 {
+  font-size: 30px;
+  color: black;
+}
+
+/* Navigation bar */
+.nav {
+  background-color: #7a6; /* purple */
+  text-align: center;
+  padding: 10px;
+}
+
+.nav a {
+  text-decoration: none;
+  color: black;
+  font-weight: bold;
+  margin: 0 10px;
+  font-size: 25px;
+}
+
+.nav a:hover {
+  color: white;
+}
+
+/* Footer */
+.footer {
+  background-color: #444;
+  color: white;
+  text-align: center;
+  padding: 12px;
+  margin-top: 10px;
+  font-size:20px; 
+}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>RNHS Mission</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>Mission</h1>
+
+<p>
+Rosales National High School is committed to providing quality education 
+that develops students’ knowledge, skills, and values. The school aims to 
+create responsible, disciplined, and productive citizens through effective 
+teaching and a supportive learning environment.
+</p>
+
+<a href="index.html" 
+
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>RNHS Vision</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>Vision</h1>
+
+<p>
+Rosales National High School envisions becoming a center of excellence 
+in education that nurtures competent, confident, and morally upright 
+individuals who will contribute to the development of the community 
+and the nation.
+</p>
+
+<a href="index.html" 
+
+</body>
+</html>
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Strands</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>Senior High School Strands</h1>
+
+<ul>
+<li>STEM – Science, Technology, Engineering, Mathematics</li>
+<li>HUMSS – Humanities and Social Sciences</li>
+<li>ABM – Accountancy, Business, Management</li>
+<li>TVL – Technical Vocational Livelihood</li>
+</ul>
+
+<a href="index.html" 
+
+</body>
+</html>
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>About RNHS</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>About Rosales National High School</h1>
+
+<p>
+Rosales National High School is one of the leading public schools
+providing quality secondary education in Rosales. The school
+offers different academic programs for students to develop their
+skills and talents.
+</p>
+
+<a href="index.html" 
+
+</body>
+</html>
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Facilities</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>School Facilities</h1>
+
+<ul>
+<li>Classrooms</li>
+    <!-- Classrooms -->
+<img src="/377160509_304888985456544_3432874115334037926_n-2-1024x768.jpg" 
+alt="RNHS Classrooms" class="Classrooms" width="100">
+    
+<li>Building</li>
+    <!-- Building -->
+<img src= "/Screenshot_20260307-080850_1.png"
+alt="RNHS Building" class="Building" width="100"
+
+<li>Library</li>
+    <!-- Library -->
+<img src="/fb_img_15698062598438283488700247394403.jpg" 
+alt="RNHS Library" class="Library" width="100">
+
+<li>Gymnasium</li>
+    <!-- Gymnasium -->
+<img src="/robert-estrella-gym.JPG" 
+alt="RNHS Gymnasium" class="Gymnasium" width="100">
+</ul>
+
+<a href="index.html" 
+
+</body>
+</html>
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Events</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>School Events</h1>
+
+<ul>
+<li>Intramurals</li>
+<li>Foundation Day</li>
+<li>Science Fair</li>
+<li>Recognition Day</li>
+</ul>
+
+<a href="index.html" 
+
+</body>
+</html>
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>History</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>History of RNHS</h1>
+
+<p>
+Rosales National High School has served the community for many
+years by providing accessible and quality education to students.
+Through dedication and commitment, the school continues to grow
+and produce successful graduates.
+</p>
+
+<a href="index.html" 
+
+</body>
+</html>
+
+
